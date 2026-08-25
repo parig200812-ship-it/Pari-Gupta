@@ -1,0 +1,6 @@
+{
+  "name": "Glowistryy",
+  "description": "Where Glow Meets Care. Premium handmade soap and skincare e-commerce web application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
